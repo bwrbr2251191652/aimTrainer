@@ -1,0 +1,47 @@
+*{
+	margin: 0;
+	padding: 0;
+	font-family: "Times New Roman";
+	user-select: none;
+}
+#area{
+	width: 100dvw;
+	height: 100dvh;
+	position: relative;
+	overflow: hidden;
+}
+#ball{
+	aspect-ratio: 1/1;
+	position: absolute;
+	background-color: #000000;
+}
+#ball:hover{
+	background-color: #4000c0;
+}
+@media(orientation: landscape){
+	#ball{
+		width: 10dvh;
+	}
+	#score{
+		font-size: 5dvh;
+	}
+}
+@media(orientation: portrait){
+	#ball{
+		width: 10dvw;
+	}
+	#score{
+		font-size: 5dvw;
+	}
+}
+#score{
+	width: 100dvw;
+	height: 10dvh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+	font-weight: bold;
+	color: #8000ff;
+	pointer-events: none;
+}
